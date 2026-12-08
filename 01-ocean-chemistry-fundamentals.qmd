@@ -3,13 +3,23 @@ title: "Section 1: Ocean Chemistry Concepts"
 format: 
     html:
         theme: cosmo
+toc-expand: 2
+code-fold: true
 ---
+Section 1 Learning Objectives:
+- 
+-
 
-## 1.1 Introduction, chemical composition of SW
 
-<embed class="pdf-embed" src="assets/pdfs/01_Chemical_composition_of_SW.pdf" type="application/pdf">
 
-[Download PDF](assets/pdfs/01_Chemical_composition_of_SW.pdf){.pdf-link}
+
+# Section 1 Topics
+@sec-1.1 Introduction, chemical composition of SW \
+@sec-1.2 Ocean circulation, Geochemical Mass Balances \
+@sec-1.3 Gas solubility and Exchange \
+@sec-1.4 Hydrothermal systems 
+
+## 1.1 Introduction, chemical composition of SW {#sec-1.1}
 
 Learning objectives:
 
@@ -18,21 +28,77 @@ Learning objectives:
 - Broadly distinguish physical / circulation differences between different ocean basins
 - Identify different elemental behavior and explain the rationale for classification
 
+<!-- <embed class="pdf-embed" src="assets/pdfs/01_Chemical_composition_of_SW.pdf" type="application/pdf">
+
+[Download PDF](assets/pdfs/01_Chemical_composition_of_SW.pdf){.pdf-link} -->
+
+
 ### Hydrogen bonding
 
 ### Salinity
 
 #### Measurement
 
-#### Impact on Circulation
 
 ### Stratification and Mixing
 
 - Mixing happens along isopycnals, not isobars - multiple orders of magnitude faster mixing along isopycnals than across (diapycnal mixing)
 
-- Video from day 2:
+#### Density
+- Density of SW
+- Difference between Spiciness and density
 
-{{< video https://www.youtube.com/watch?v=ITkX51VpDjc >}}
+
+```{python}
+#| label: fig-ts
+#| fig-cap: "A TS diagram"
+
+import numpy as np
+import matplotlib.pyplot as plt
+import gsw
+
+t = np.arange(-2, 30, .1)
+s = np.arange(30, 35, .1)
+[s_grid, t_grid] = np.meshgrid(s, t)
+dens = gsw.density.sigma0(s_grid,t_grid)
+
+
+cs = plt.contourf(s_grid, t_grid, dens, levels=20) # with 
+cbar = plt.colorbar(cs, label=r'Density ($\sigma_0$)')
+
+ct = plt.contour(s_grid, t_grid, dens, levels=20, colors='k')
+plt.clabel(ct, inline=True, fontsize=8)
+plt.xlabel('Salinity')
+plt.ylabel(r'Temperature ($^\circ$C)')
+plt.title('Density - a non-conservative property')
+plt.show()
+```
+
+For example see @fig-ts
+
+```{python}
+
+spiciness = gsw.spiciness0(s_grid, t_grid)
+
+cs = plt.contourf(s_grid, t_grid, dens, levels=20) # with 
+cbar = plt.colorbar(cs, label=r'Density ($\sigma_0$)')
+
+ct = plt.contour(s_grid, t_grid, spiciness, levels=20, colors='k')
+plt.clabel(ct, inline=True, fontsize=8)
+plt.xlabel('Salinity')
+plt.ylabel(r'Temperature ($^\circ$C)')
+plt.title('Spiciness - not quite orthogonal to density')
+plt.show()
+```
+
+#### The impact of pressure on temperature and density (in-situ vs. potential)
+
+\[-In-situ vs. potential temperature figures\]
+
+
+<!-- - Video from day 2:
+
+{{< video https://www.youtube.com/watch?v=ITkX51VpDjc >}} -->
 
 ### Circulation and Biology
 
@@ -47,9 +113,7 @@ Learning objectives:
 
 - Volume vs. mass in the denominator?
 
-#### The impact of pressure on temperature and density (in-situ vs. potential)
 
-\[-In-situ vs. potential temperature figures\]
 
 ### Element Classification
 
@@ -57,11 +121,11 @@ Learning objectives:
 
 ### Gas Solubility
 
-## 1.2 Ocean circulation, Geochemical Mass Balances
+## 1.2 Ocean circulation, Geochemical Mass Balances {#sec-1.2}
 
-<embed class="pdf-embed" src="assets/pdfs/02_Circulation_Mass_Balance.pdf" type="application/pdf">
+<!-- <embed class="pdf-embed" src="assets/pdfs/02_Circulation_Mass_Balance.pdf" type="application/pdf">
 
-[Download PDF](assets/pdfs/02_Circulation_Mass_Balance.pdf){.pdf-link}
+[Download PDF](assets/pdfs/02_Circulation_Mass_Balance.pdf){.pdf-link} -->
 
 ### Types of circulation - overturning vs. wind-driven
 
@@ -80,13 +144,13 @@ Upwelling, gyres, ekman pumping, impact on biology
   - Balance between reactants and products
   - Geochemical cycles, balance of inputs/outputs with reservoirs
 
-<embed class="pdf-embed" src="assets/pdfs/Geochemical_Mass_Balance.pdf" type="application/pdf">
+<!-- <embed class="pdf-embed" src="assets/pdfs/Geochemical_Mass_Balance.pdf" type="application/pdf">
 
-[Download PDF](assets/pdfs/Geochemical_Mass_Balance.pdf){.pdf-link}
+[Download PDF](assets/pdfs/Geochemical_Mass_Balance.pdf){.pdf-link} -->
 
-- Video from day 3:
+<!-- - Video from day 3:
 
-{{< video https://www.youtube.com/watch?v=932IZc6Aee4 >}}
+{{< video https://www.youtube.com/watch?v=932IZc6Aee4 >}} -->
 
 #### Terminology:
 
@@ -99,30 +163,30 @@ Upwelling, gyres, ekman pumping, impact on biology
 | **Reservoir** | Amount contained in a volume or mass | mol $O_2$ |
 | **Transport** | Total movement of a quantity | mol $O_2$ d$^{-1}$ or m d$^{-1}$ |
 
-## 1.3 Gas solubility and Exchange
+## 1.3 Gas solubility and Exchange {#sec-1.3}
 
 ### Gas Solubility
 
-<embed class="pdf-embed" src="assets/pdfs/Gas_Solubility.pdf" type="application/pdf">
+<!-- <embed class="pdf-embed" src="assets/pdfs/Gas_Solubility.pdf" type="application/pdf">
 
 [Download PDF](assets/pdfs/Gas_Solubility.pdf){.pdf-link}
 
 - Video from day 4:
 
-{{< video https://www.youtube.com/watch?v=22kmRtzZk8o >}}
+{{< video https://www.youtube.com/watch?v=22kmRtzZk8o >}} -->
 
 ### Gas Exchange
 
-<embed class="pdf-embed" src="assets/pdfs/Gas_Exchange.pdf" type="application/pdf">
+<!-- <embed class="pdf-embed" src="assets/pdfs/Gas_Exchange.pdf" type="application/pdf">
 
-[Download PDF](assets/pdfs/Gas_Exchange.pdf){.pdf-link}
+[Download PDF](assets/pdfs/Gas_Exchange.pdf){.pdf-link} -->
 
-## 1.4 Hydrothermal systems
+## 1.4 Hydrothermal systems {#sec-1.4}
 
-<embed class="pdf-embed" src="assets/pdfs/Hydrothermal.pdf" type="application/pdf">
+<!-- <embed class="pdf-embed" src="assets/pdfs/Hydrothermal.pdf" type="application/pdf">
 
 [Download PDF](assets/pdfs/Hydrothermal.pdf){.pdf-link}
 
 - Video from day 5:
 
-{{< video https://www.youtube.com/watch?v=RPWpwPGYD80 >}}
+{{< video https://www.youtube.com/watch?v=RPWpwPGYD80 >}} -->

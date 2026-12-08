@@ -32,7 +32,7 @@
     "href": "01-ocean-chemistry-fundamentals.html",
     "title": "Section 1: Ocean Chemistry Concepts",
     "section": "",
-    "text": "Download PDF\nLearning objectives:\n\nDescribe the properties of saltwater that are important to how the ocean circulates\nUnderstand differences between units and why it matters\nBroadly distinguish physical / circulation differences between different ocean basins\nIdentify different elemental behavior and explain the rationale for classification\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMixing happens along isopycnals, not isobars - multiple orders of magnitude faster mixing along isopycnals than across (diapycnal mixing)\nVideo from day 2:\n\n\n\n\n\n\nAs waters age (circulate through the ocean, out of contact with the atmosphere) they accumulate the signal of respiration\n[ photosynthesis / respiration equation]\n\n\n\n\n\n[gif of SAMW pathway from observations]\n\n\n\n\n\nVolume vs. mass in the denominator?\n\n\n\n[-In-situ vs. potential temperature figures]"
+    "text": "Main topics in Section 1 Section 2 Introduction, chemical composition of SW\nSection 3 Ocean circulation, Geochemical Mass Balances\nSection 4 Gas solubility and Exchange\nSection 5 Hydrothermal systems"
   },
   {
     "objectID": "01-ocean-chemistry-fundamentals.html#introduction-chemical-composition-of-sw",
@@ -45,22 +45,22 @@
     "objectID": "01-ocean-chemistry-fundamentals.html#ocean-circulation-geochemical-mass-balances",
     "href": "01-ocean-chemistry-fundamentals.html#ocean-circulation-geochemical-mass-balances",
     "title": "Section 1: Ocean Chemistry Concepts",
-    "section": "1.2 Ocean circulation, Geochemical Mass Balances",
-    "text": "1.2 Ocean circulation, Geochemical Mass Balances\n\nDownload PDF\n\nTypes of circulation - overturning vs. wind-driven\n\nWind-driven circulation\nUpwelling, gyres, ekman pumping, impact on biology\n\n\nSeasonal mixing\n\nseasonal mixed layer changes depth due to seasonal variability in wind speed, surface heating\nbelow the seasonal thermocline you have a permanent thermocline\n\n\n\n\nGeochemical mass balances\n\nTwo types:\n\nBalance between reactants and products\nGeochemical cycles, balance of inputs/outputs with reservoirs\n\n\n\nDownload PDF\n\nVideo from day 3:\n\n\n\nTerminology:\n\nConcentration vs. flux vs. transport vs. reservoir\n\n\n\n\n\n\n\n\n\nTerm\nDescr.\nUnits\n\n\n\n\nConcentration\nQuantity per unit mass or volume\nmol \\(O_2\\) kg\\(^{-1}\\) or mol \\(O_2\\) m\\(^{-3}\\)\n\n\nFlux\nMovement of some quantity across a boundary per unit time\nmol \\(O_2\\) m\\(^{-2}\\) d\\(^{-1}\\)\n\n\nReservoir\nAmount contained in a volume or mass\nmol \\(O_2\\)\n\n\nTransport\nTotal movement of a quantity\nmol \\(O_2\\) d\\(^{-1}\\) or m d\\(^{-1}\\)"
+    "section": "",
+    "text": "Download PDF\n\n\n\n\nUpwelling, gyres, ekman pumping, impact on biology\n\n\n\n\nseasonal mixed layer changes depth due to seasonal variability in wind speed, surface heating\nbelow the seasonal thermocline you have a permanent thermocline\n\n\n\n\n\n\nTwo types:\n\nBalance between reactants and products\nGeochemical cycles, balance of inputs/outputs with reservoirs\n\n\n\nDownload PDF\n\nVideo from day 3:\n\n\n\n\n\nConcentration vs. flux vs. transport vs. reservoir\n\n\n\n\n\n\n\n\n\nTerm\nDescr.\nUnits\n\n\n\n\nConcentration\nQuantity per unit mass or volume\nmol \\(O_2\\) kg\\(^{-1}\\) or mol \\(O_2\\) m\\(^{-3}\\)\n\n\nFlux\nMovement of some quantity across a boundary per unit time\nmol \\(O_2\\) m\\(^{-2}\\) d\\(^{-1}\\)\n\n\nReservoir\nAmount contained in a volume or mass\nmol \\(O_2\\)\n\n\nTransport\nTotal movement of a quantity\nmol \\(O_2\\) d\\(^{-1}\\) or m d\\(^{-1}\\)"
   },
   {
     "objectID": "01-ocean-chemistry-fundamentals.html#gas-solubility-and-exchange",
     "href": "01-ocean-chemistry-fundamentals.html#gas-solubility-and-exchange",
     "title": "Section 1: Ocean Chemistry Concepts",
-    "section": "1.3 Gas solubility and Exchange",
-    "text": "1.3 Gas solubility and Exchange\n\nGas Solubility\n\nDownload PDF\n\nVideo from day 4:\n\n\n\n\nGas Exchange\n\nDownload PDF"
+    "section": "",
+    "text": "Download PDF\n\nVideo from day 4:\n\n\n\n\n\n\nDownload PDF"
   },
   {
     "objectID": "01-ocean-chemistry-fundamentals.html#hydrothermal-systems",
     "href": "01-ocean-chemistry-fundamentals.html#hydrothermal-systems",
     "title": "Section 1: Ocean Chemistry Concepts",
-    "section": "1.4 Hydrothermal systems",
-    "text": "1.4 Hydrothermal systems\n\nDownload PDF\n\nVideo from day 5:"
+    "section": "",
+    "text": "Download PDF\n\nVideo from day 5:"
   },
   {
     "objectID": "03-thermodynamics.html",
@@ -221,14 +221,14 @@
     "href": "index.html",
     "title": "Chemical Oceanography",
     "section": "",
-    "text": "Course material for OCN 623. This site is currently under development."
+    "text": "[Spring 2027: under development, I’ll remove this header once dates/etc. are updated for 2027. Course materials will continue to develop over time.]\nCourse material for OCN 623."
   },
   {
     "objectID": "index.html#instructor",
     "href": "index.html#instructor",
     "title": "Chemical Oceanography",
     "section": "Instructor",
-    "text": "Instructor\nSeth Bushinsky: smb4@hawaii.edu, MSB 523\nIndividual lectures by other MGG members"
+    "text": "Instructor\nSeth Bushinsky: smb4@hawaii.edu, MSB 523\nIndividual lectures by other MGGD members"
   },
   {
     "objectID": "index.html#course-texts",
@@ -249,14 +249,14 @@
     "href": "index.html#zoom-link-for-whenif-we-need-it",
     "title": "Chemical Oceanography",
     "section": "Zoom link for when/if we need it",
-    "text": "Zoom link for when/if we need it\nE-mail me to request the zoom link, otherwise I’ll send it out at the start of the semester.\n\nMost days I will log in to zoom, if only to record the lecture easily. I’ll post these recordings after class, but it’s much better to be present in person."
+    "text": "Zoom link for when/if we need it\nE-mail me to request the zoom link, otherwise I’ll send it out at the start of the semester."
   },
   {
     "objectID": "index.html#office-hours",
     "href": "index.html#office-hours",
     "title": "Chemical Oceanography",
     "section": "Office hours",
-    "text": "Office hours\nMondays at 11am, MSB 523. If you need to meet via Zoom instead, let me know."
+    "text": "Office hours\nTBD - we’ll try to find a time that works well for everyone. If you need to meet via Zoom instead, let me know."
   },
   {
     "objectID": "index.html#course-schedule",
@@ -355,5 +355,47 @@
     "title": "Section 2: The chemical signature of life in the ocean",
     "section": "2.6 Trace elements in SW",
     "text": "2.6 Trace elements in SW"
+  },
+  {
+    "objectID": "01-ocean-chemistry-fundamentals.html#sec-1.1",
+    "href": "01-ocean-chemistry-fundamentals.html#sec-1.1",
+    "title": "Section 1: Ocean Chemistry Concepts",
+    "section": "1.1 Introduction, chemical composition of SW",
+    "text": "1.1 Introduction, chemical composition of SW\nLearning objectives:\n\nDescribe the properties of saltwater that are important to how the ocean circulates\nUnderstand differences between units and why it matters\nBroadly distinguish physical / circulation differences between different ocean basins\nIdentify different elemental behavior and explain the rationale for classification\n\n\n\nHydrogen bonding\n\n\nSalinity\n\nMeasurement\n\n\n\nStratification and Mixing\n\nMixing happens along isopycnals, not isobars - multiple orders of magnitude faster mixing along isopycnals than across (diapycnal mixing)\n\n\nDensity\n\nDensity of SW\nDifference between Spiciness and density\n\n\n\nCode\nimport numpy as np\nimport matplotlib.pyplot as plt\nimport gsw\n\nt = np.arange(-2, 30, .1)\ns = np.arange(30, 35, .1)\n[s_grid, t_grid] = np.meshgrid(s, t)\ndens = gsw.density.sigma0(s_grid,t_grid)\n\n\ncs = plt.contourf(s_grid, t_grid, dens, levels=20) # with \ncbar = plt.colorbar(cs, label=r'Density ($\\sigma_0$)')\n\nct = plt.contour(s_grid, t_grid, dens, levels=20, colors='k')\nplt.clabel(ct, inline=True, fontsize=8)\nplt.xlabel('Salinity')\nplt.ylabel(r'Temperature ($^\\circ$C)')\nplt.title('Density - a non-conservative property')\nplt.show()\n\n\n\n\n\n\n\n\nFigure 1: A TS diagram\n\n\n\n\n\nFor example see Figure 1\n\n\nCode\nspiciness = gsw.spiciness0(s_grid, t_grid)\n\ncs = plt.contourf(s_grid, t_grid, dens, levels=20) # with \ncbar = plt.colorbar(cs, label=r'Density ($\\sigma_0$)')\n\nct = plt.contour(s_grid, t_grid, spiciness, levels=20, colors='k')\nplt.clabel(ct, inline=True, fontsize=8)\nplt.xlabel('Salinity')\nplt.ylabel(r'Temperature ($^\\circ$C)')\nplt.title('Spiciness - not quite orthogonal to density')\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\nThe impact of pressure on temperature and density (in-situ vs. potential)\n[-In-situ vs. potential temperature figures]\n\n\n\n\nCirculation and Biology\n\nAs waters age (circulate through the ocean, out of contact with the atmosphere) they accumulate the signal of respiration\n[ photosynthesis / respiration equation]\n\n\n\nSection view \\(\\neq\\) Actual Circulation\n\n[gif of SAMW pathway from observations]\n\n\n\nUnits\n\nVolume vs. mass in the denominator?\n\n\n\nElement Classification\n\n\nComposition of the Atmosphere\n\n\nGas Solubility"
+  },
+  {
+    "objectID": "01-ocean-chemistry-fundamentals.html#sec-1.2",
+    "href": "01-ocean-chemistry-fundamentals.html#sec-1.2",
+    "title": "Section 1: Ocean Chemistry Concepts",
+    "section": "1.2 Ocean circulation, Geochemical Mass Balances",
+    "text": "1.2 Ocean circulation, Geochemical Mass Balances\n\n\nTypes of circulation - overturning vs. wind-driven\n\nWind-driven circulation\nUpwelling, gyres, ekman pumping, impact on biology\n\n\nSeasonal mixing\n\nseasonal mixed layer changes depth due to seasonal variability in wind speed, surface heating\nbelow the seasonal thermocline you have a permanent thermocline\n\n\n\n\nGeochemical mass balances\n\nTwo types:\n\nBalance between reactants and products\nGeochemical cycles, balance of inputs/outputs with reservoirs\n\n\n\n\n\nTerminology:\n\nConcentration vs. flux vs. transport vs. reservoir\n\n\n\n\n\n\n\n\n\nTerm\nDescr.\nUnits\n\n\n\n\nConcentration\nQuantity per unit mass or volume\nmol \\(O_2\\) kg\\(^{-1}\\) or mol \\(O_2\\) m\\(^{-3}\\)\n\n\nFlux\nMovement of some quantity across a boundary per unit time\nmol \\(O_2\\) m\\(^{-2}\\) d\\(^{-1}\\)\n\n\nReservoir\nAmount contained in a volume or mass\nmol \\(O_2\\)\n\n\nTransport\nTotal movement of a quantity\nmol \\(O_2\\) d\\(^{-1}\\) or m d\\(^{-1}\\)"
+  },
+  {
+    "objectID": "01-ocean-chemistry-fundamentals.html#sec-1.3",
+    "href": "01-ocean-chemistry-fundamentals.html#sec-1.3",
+    "title": "Section 1: Ocean Chemistry Concepts",
+    "section": "1.3 Gas solubility and Exchange",
+    "text": "1.3 Gas solubility and Exchange\n\nGas Solubility\n\n\n\nGas Exchange"
+  },
+  {
+    "objectID": "01-ocean-chemistry-fundamentals.html#sec-1.4",
+    "href": "01-ocean-chemistry-fundamentals.html#sec-1.4",
+    "title": "Section 1: Ocean Chemistry Concepts",
+    "section": "1.4 Hydrothermal systems",
+    "text": "1.4 Hydrothermal systems"
+  },
+  {
+    "objectID": "01-ocean-chemistry-fundamentals.html#main-topics-in-section-1",
+    "href": "01-ocean-chemistry-fundamentals.html#main-topics-in-section-1",
+    "title": "Section 1: Ocean Chemistry Concepts",
+    "section": "Main topics in Section 1",
+    "text": "Main topics in Section 1\nSection 3 Introduction, chemical composition of SW\nSection 4 Ocean circulation, Geochemical Mass Balances\nSection 5 Gas solubility and Exchange\nSection 6 Hydrothermal systems"
+  },
+  {
+    "objectID": "01-ocean-chemistry-fundamentals.html#section-1-learning-objectives",
+    "href": "01-ocean-chemistry-fundamentals.html#section-1-learning-objectives",
+    "title": "Section 1: Ocean Chemistry Concepts",
+    "section": "",
+    "text": "Main topics in Section 1 Section 2 Introduction, chemical composition of SW\nSection 3 Ocean circulation, Geochemical Mass Balances\nSection 4 Gas solubility and Exchange\nSection 5 Hydrothermal systems"
   }
 ]
